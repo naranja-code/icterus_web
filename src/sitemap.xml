@@ -1,7 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 1. Página Principal (Hub General) -->
   <url>
     <loc>https://icterus.com.ve/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- 2. Soporte Técnico Presencial (La Guaira & Caracas) -->
+  <url>
+    <loc>https://icterus.com.ve/soporte-tecnico/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 3. Desarrollo Web, Hosting y Dominios (Remoto Venezuela) -->
+  <url>
+    <loc>https://icterus.com.ve/desarrollo-web/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 4. Portafolio de Proyectos y Casos Reales -->
+  <url>
+    <loc>https://icterus.com.ve/portafolio/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 5. Contacto Directo -->
+  <url>
+    <loc>https://icterus.com.ve/contacto/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

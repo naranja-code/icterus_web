@@ -145,16 +145,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Construcción del mensaje profesional para WhatsApp
       const waMessage = 
-`*SOLICITUD TÉCNICA - ICTERUS LA GUAIRA*
+`*SOLICITUD DE SERVICIOS - ICTERUS*
 ━━━━━━━━━━━━━━━━━━━━
 👤 *Contacto:* ${nombre}
 🏢 *Comercio / Empresa:* ${negocio}
-📍 *Ubicación:* ${zona}
+📍 *Ubicación / Modalidad:* ${zona}
 ⚙️ *Servicio Solicitado:* ${servicio}
-📝 *Detalle de Falla / Requerimiento:*
+📝 *Detalle del Requerimiento:*
 ${detalle}
 ━━━━━━━━━━━━━━━━━━━━
-_Enviado desde la web de Icterus - Atención directa José Rodríguez_`;
+_Enviado desde https://icterus.com.ve - Atención directa José Rodríguez_`;
 
       const encodedMessage = encodeURIComponent(waMessage);
       const fullWaUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodedMessage}`;
@@ -195,6 +195,32 @@ _Enviado desde la web de Icterus - Atención directa José Rodríguez_`;
       if (diagnosticForm) diagnosticForm.reset();
       if (successBox) successBox.classList.remove("show");
       if (formCard) formCard.style.display = "block";
+    });
+  }
+
+  // 8. Filtrado Dinámico de Proyectos (Página de Portafolio)
+  const filterBtns = document.querySelectorAll("#portfolioFilters .filter-btn");
+  const portfolioItems = document.querySelectorAll("#portfolioGrid .portfolio-item");
+
+  if (filterBtns.length > 0 && portfolioItems.length > 0) {
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => {
+          b.classList.remove("active", "btn-primary");
+          b.classList.add("btn-outline-secondary");
+        });
+        btn.classList.add("active", "btn-primary");
+        btn.classList.remove("btn-outline-secondary");
+
+        const filterValue = btn.getAttribute("data-filter");
+        portfolioItems.forEach((item) => {
+          if (filterValue === "all" || item.getAttribute("data-category") === filterValue) {
+            item.style.display = "block";
+          } else {
+            item.style.display = "none";
+          }
+        });
+      });
     });
   }
 });
