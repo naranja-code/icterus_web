@@ -2,17 +2,38 @@
 // ICTERUS MASTER SCSS ENTRY POINT
 // ==========================================
 
-// 1. Variables & Overrides
+// 1. Bootstrap Functions & Variables Configuration
+@import "bootstrap/scss/functions";
 @import "base/variables";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
 
-// 2. Bootstrap Core Framework
-@import "bootstrap/scss/bootstrap";
+// 2. Bootstrap Core Modules (Importación Quirúrgica - Eliminando componentes no usados)
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/nav";
+@import "bootstrap/scss/navbar";
+@import "bootstrap/scss/accordion";
+@import "bootstrap/scss/badge";
+@import "bootstrap/scss/spinners";
+@import "bootstrap/scss/helpers";
+@import "bootstrap/scss/utilities/api";
 
 // 3. Modular Components
 @import "components/cards";
 @import "components/terminal";
 @import "components/buttons";
 @import "components/badges";
+
 
 // 4. Section Layouts (Estilo Claro & Limpio)
 @import "layout/navbar";

@@ -21,6 +21,8 @@
       name="robots"
       content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
     />
+    <meta name="theme-color" content="#f27200" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="canonical" href="https://icterus.com.ve/" />
 
     <!-- Georreferenciación para Motores de Búsqueda -->
@@ -216,6 +218,66 @@
         }
       }
     </script>
+
+    <!-- ========================================================== -->
+    <!-- SCHEMA.ORG / FAQPAGE (RICH SNIPPETS INTERACTIVOS EN GOOGLE) -->
+    <!-- ========================================================== -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿En cuánto tiempo puedes llegar a mi negocio si tengo una emergencia técnica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para comercios ubicados en Catia La Mar y Maiquetía, el tiempo de respuesta presencial promedio es de 20 a 35 minutos. En La Guaira y Caraballeda, el desplazamiento toma entre 30 y 50 minutos. En Caracas se atienden visitas presenciales coordinadas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué tipos y marcas de impresoras láser atiendes en La Guaira y Caracas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atendemos impresoras láser monocromáticas y multifuncionales corporativas: HP LaserJet, Canon, Brother, Xerox, Epson y Samsung. Resolvemos rodillos gastados, atascos de papel, fallas de película fusora, thermistor y configuración en red local."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El mantenimiento de computadoras pone en riesgo mis datos contables o de facturación?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutamente no. Nuestro protocolo técnico inicia con una verificación y respaldo seguro de bases de datos contables (Saint, A2, Profit Plus, Valery), archivos fiscales y sistemas administrativos antes de intervenir el hardware."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona exactamente el Plan Preventivo Mensual?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El plan contempla visitas mensuales programadas a tu local para limpieza profunda interna contra polvo y salitre marino, lubricación de rodillos, chequeo de pasta térmica y diagnóstico de software, además de prioridad de atención en menos de 90 minutos ante cualquier contingencia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Trabajas con empresas aduaneras y de carga con alto volumen de trabajo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Contamos con amplia experiencia atendiendo agencias aduaneras en La Guaira y Maiquetía donde la emisión de manifiestos, guías aéreas y documentos de nacionalización no puede detenerse bajo ningún concepto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué garantía tienen los servicios y repuestos suministrados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Todo servicio técnico cuenta con Garantía de Operatividad 100%: el equipo se entrega probado y calibrado en tu presencia. Los componentes y repuestos instalados cuentan con garantía de reposición directa ante desperfectos de fábrica."
+            }
+          }
+        ]
+      }
+    </script>
     <!-- Google Tag Manager -->
     <script>
       (function (w, d, s, l, i) {
@@ -291,11 +353,14 @@
           <!-- Enlaces y CTA -->
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
-              <li class="nav-item">
+              <!-- <li class="nav-item">
                 <a class="nav-link" href="#servicios">Servicios</a>
-              </li>
+              </li> -->
+              <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
               <li class="nav-item">
-                <a class="nav-link" href="soporte-tecnico/">Soporte Presencial</a>
+                <a class="nav-link" href="soporte-tecnico/"
+                  >Soporte Presencial</a
+                >
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="desarrollo-web/">Desarrollo Web</a>
@@ -303,15 +368,15 @@
               <li class="nav-item">
                 <a class="nav-link" href="portafolio/">Portafolio</a>
               </li>
-              <li class="nav-item">
+              <!-- <li class="nav-item">
                 <a class="nav-link" href="#especialista">El Especialista</a>
-              </li>
-              <li class="nav-item">
+              </li> -->
+              <!-- <li class="nav-item">
                 <a class="nav-link" href="#planes">Planes</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#cobertura">Cobertura</a>
-              </li>
+              </li> -->
               <li class="nav-item">
                 <a class="nav-link" href="contacto/">Contacto</a>
               </li>
@@ -348,15 +413,25 @@
             <div class="col-lg-7">
               <div class="badge-orange mb-3">
                 <span class="active-dot"></span>
-                <span>Soporte Presencial: La Guaira & Caracas • Soluciones Web: Toda Venezuela</span>
+                <span
+                  >Soporte Presencial: La Guaira & Caracas • Soluciones Web:
+                  Toda Venezuela</span
+                >
               </div>
 
               <h1 class="hero-h1 mb-3">
-                Soporte Técnico IT en <span class="highlight-orange">La Guaira y Caracas</span> y Desarrollo Web para Toda Venezuela.
+                Soporte Técnico IT en
+                <span class="highlight-orange">La Guaira y Caracas</span> y
+                Desarrollo Web para Toda Venezuela.
               </h1>
 
               <p class="hero-subtitle mb-4">
-                En <strong>Icterus</strong> recibes atención directa de <strong>José Rodríguez</strong> (TSU en Informática). Reparamos tus computadoras e impresoras láser en <strong>La Guaira y Caracas</strong>, y construimos sitios web profesionales, hosting, dominios y correo corporativo para toda <strong>Venezuela</strong>.
+                En <strong>Icterus</strong> recibes atención directa de
+                <strong>José Rodríguez</strong> (TSU en Informática). Reparamos
+                tus computadoras e impresoras láser en
+                <strong>La Guaira y Caracas</strong>, y construimos sitios web
+                profesionales, hosting, dominios y correo corporativo para toda
+                <strong>Venezuela</strong>.
               </p>
 
               <!-- Dual CTAs: Urgencia Presencial vs Desarrollo Web -->
@@ -499,7 +574,7 @@
                   <i class="bi bi-lightning-charge"></i>
                 </div>
                 <div>
-                  <h3 class="trust-title ">Respuesta Rápida en Sitio</h3>
+                  <h3 class="trust-title">Respuesta Rápida en Sitio</h3>
                   <p class="trust-desc">
                     Desplazamiento técnico ágil a tu comercio en Catia La Mar,
                     Maiquetía o La Guaira.
@@ -546,7 +621,8 @@
                 <div>
                   <h3 class="trust-title">La Guaira, Caracas & Venezuela</h3>
                   <p class="trust-desc">
-                    Presencial en La Guaira y Caracas. Servicios web y hosting 100% remotos para todo el país.
+                    Presencial en La Guaira y Caracas. Servicios web y hosting
+                    100% remotos para todo el país.
                   </p>
                 </div>
               </div>
@@ -566,7 +642,8 @@
             >
             <span class="text-muted">•</span>
             <span class="text-dark fw-bold"
-              ><i class="bi bi-printer text-warning me-1"></i>Impresoras Láser</span
+              ><i class="bi bi-printer text-warning me-1"></i>Impresoras
+              Láser</span
             >
             <span class="text-muted">•</span>
             <span class="text-dark fw-bold"
@@ -574,11 +651,13 @@
             >
             <span class="text-muted">•</span>
             <span class="text-dark fw-bold"
-              ><i class="bi bi-code-slash text-warning me-1"></i>Desarrollo Web & SEO</span
+              ><i class="bi bi-code-slash text-warning me-1"></i>Desarrollo Web
+              & SEO</span
             >
             <span class="text-muted">•</span>
             <span class="text-dark fw-bold"
-              ><i class="bi bi-hdd-network text-warning me-1"></i>Dominios & Cloudflare</span
+              ><i class="bi bi-hdd-network text-warning me-1"></i>Dominios &
+              Cloudflare</span
             >
           </div>
         </div>
@@ -599,7 +678,7 @@
                   class="photo-img"
                   width="450"
                   height="550"
-                  style="aspect-ratio: 450/550; object-fit: cover;"
+                  style="aspect-ratio: 450/550; object-fit: cover"
                   loading="lazy"
                 />
                 <div class="photo-bottom-card">
@@ -617,19 +696,38 @@
                 RESPALDO HUMANO, INGENIERÍA Y COMPROMISO DIRECTO
               </div>
               <h2 class="display-6 font-headline fw-bold text-dark mb-3">
-                "Detrás de Icterus estoy yo: tecnología confiable para que tu negocio crezca."
+                "Detrás de Icterus estoy yo: tecnología confiable para que tu
+                negocio crezca."
               </h2>
 
               <p class="text-secondary fs-6 mb-3">
-                Soy <strong>José Rodríguez</strong>, TSU en Informática y estudiante de <strong>Ingeniería en Informática en la UNEXCA</strong>. Fundé <strong>Icterus</strong> para ofrecer soluciones tecnológicas transparentes y efectivas, integrando el soporte de hardware en campo con la ingeniería de software y desarrollo web moderno.
+                Soy <strong>José Rodríguez</strong>, TSU en Informática y
+                estudiante de
+                <strong>Ingeniería en Informática en la UNEXCA</strong>. Fundé
+                <strong>Icterus</strong> para ofrecer soluciones tecnológicas
+                transparentes y efectivas, integrando el soporte de hardware en
+                campo con la ingeniería de software y desarrollo web moderno.
               </p>
 
               <p class="text-secondary fs-6 mb-3">
-                En el área física, me traslado directamente a tu local u oficina en <strong>La Guaira (Catia La Mar, Maiquetía, Urimare, Caraballeda) y Caracas</strong> para atender fallas críticas en computadoras, redes locales e impresoras láser de facturación continua, protegiendo tus equipos del polvo y el salitre costero.
+                En el área física, me traslado directamente a tu local u oficina
+                en
+                <strong
+                  >La Guaira (Catia La Mar, Maiquetía, Urimare, Caraballeda) y
+                  Caracas</strong
+                >
+                para atender fallas críticas en computadoras, redes locales e
+                impresoras láser de facturación continua, protegiendo tus
+                equipos del polvo y el salitre costero.
               </p>
 
               <p class="text-secondary fs-6 mb-4">
-                En el área digital, trabajo de forma <strong>100% remota para toda Venezuela</strong>, desarrollando páginas web rápidas, optimizadas para SEO y configurando dominios, hosting y correos corporativos blindados con SPF, DKIM y DMARC. Al contactar a Icterus, tratas directamente con el especialista a cargo.
+                En el área digital, trabajo de forma
+                <strong>100% remota para toda Venezuela</strong>, desarrollando
+                páginas web rápidas, optimizadas para SEO y configurando
+                dominios, hosting y correos corporativos blindados con SPF, DKIM
+                y DMARC. Al contactar a Icterus, tratas directamente con el
+                especialista a cargo.
               </p>
 
               <!-- Grid de Credenciales y Garantías -->
@@ -638,7 +736,8 @@
                   <i class="bi bi-mortarboard-fill cred-icon"></i>
                   <h4 class="cred-title">Formación Académica</h4>
                   <p class="cred-desc">
-                    TSU en Informática y estudiante de Ingeniería de Computación en UNEXCA.
+                    TSU en Informática y estudiante de Ingeniería de Computación
+                    en UNEXCA.
                   </p>
                 </div>
 
@@ -646,7 +745,8 @@
                   <i class="bi bi-tools cred-icon"></i>
                   <h4 class="cred-title">Hardware & Impresoras</h4>
                   <p class="cred-desc">
-                    Diagnóstico certero en impresoras láser, rodillos, fusores y PCs en La Guaira y Caracas.
+                    Diagnóstico certero en impresoras láser, rodillos, fusores y
+                    PCs en La Guaira y Caracas.
                   </p>
                 </div>
 
@@ -654,7 +754,8 @@
                   <i class="bi bi-code-slash cred-icon"></i>
                   <h4 class="cred-title">Desarrollo Web & Cloud</h4>
                   <p class="cred-desc">
-                    Sitios modernos, SEO técnico, DNS Cloudflare, hosting y correo corporativo en toda Venezuela.
+                    Sitios modernos, SEO técnico, DNS Cloudflare, hosting y
+                    correo corporativo en toda Venezuela.
                   </p>
                 </div>
 
@@ -662,7 +763,8 @@
                   <i class="bi bi-chat-heart-fill cred-icon"></i>
                   <h4 class="cred-title">Compromiso Directo</h4>
                   <p class="cred-desc">
-                    Garantía operativa y atención personalizada de José Rodríguez sin intermediarios.
+                    Garantía operativa y atención personalizada de José
+                    Rodríguez sin intermediarios.
                   </p>
                 </div>
               </div>
@@ -697,17 +799,26 @@
               Soporte Presencial en Sitio y Desarrollo Web Remoto
             </h2>
             <p class="text-secondary fs-6">
-              Dos pilares diseñados para la continuidad y el crecimiento de tu negocio: hardware confiable en La Guaira y Caracas, y presencia digital de alto impacto en toda Venezuela.
+              Dos pilares diseñados para la continuidad y el crecimiento de tu
+              negocio: hardware confiable en La Guaira y Caracas, y presencia
+              digital de alto impacto en toda Venezuela.
             </p>
           </div>
 
           <!-- PILAR 1: SOPORTE TÉCNICO PRESENCIAL -->
-          <div class="d-flex align-items-center justify-content-between mb-4 flex-wrap gap-2">
+          <div
+            class="d-flex align-items-center justify-content-between mb-4 flex-wrap gap-2"
+          >
             <div>
-              <span class="badge bg-warning bg-opacity-10 text-warning-emphasis font-code fw-bold px-3 py-2 rounded-pill">
-                <i class="bi bi-geo-alt-fill me-1"></i> PRESENCIAL EN LA GUAIRA Y CARACAS
+              <span
+                class="badge bg-warning bg-opacity-10 text-warning-emphasis font-code fw-bold px-3 py-2 rounded-pill"
+              >
+                <i class="bi bi-geo-alt-fill me-1"></i> PRESENCIAL EN LA GUAIRA
+                Y CARACAS
               </span>
-              <h3 class="h4 font-headline fw-bold text-dark mt-2 mb-0">Hardware, Impresoras Láser & Redes</h3>
+              <h3 class="h4 font-headline fw-bold text-dark mt-2 mb-0">
+                Hardware, Impresoras Láser & Redes
+              </h3>
             </div>
             <a href="soporte-tecnico/" class="btn btn-outline-primary btn-sm">
               <span>Ver Detalles de Soporte Presencial</span>
@@ -728,7 +839,8 @@
                   </h3>
                   <p class="service-text">
                     Especialistas en equipos monofuncionales y multifuncionales
-                    de alto rendimiento para aduanas, bodegones y oficinas en La Guaira y Caracas.
+                    de alto rendimiento para aduanas, bodegones y oficinas en La
+                    Guaira y Caracas.
                   </p>
                   <ul class="service-features-list">
                     <li>
@@ -765,9 +877,7 @@
                   <div class="service-icon-wrapper">
                     <i class="bi bi-pc-display"></i>
                   </div>
-                  <h3 class="service-heading">
-                    PCs, Laptops & Cajas de Cobro
-                  </h3>
+                  <h3 class="service-heading">PCs, Laptops & Cajas de Cobro</h3>
                   <p class="service-text">
                     Aseguramos la máxima velocidad y estabilidad operativa en
                     los computadores donde cobras y administras tu inventario
@@ -811,20 +921,26 @@
                     Redes Locales (LAN) & Puntos de Pago
                   </h3>
                   <p class="service-text">
-                    Interconexión estable entre cajas, impresoras de red y servidores administrativos locales para evitar caídas de cobro.
+                    Interconexión estable entre cajas, impresoras de red y
+                    servidores administrativos locales para evitar caídas de
+                    cobro.
                   </p>
                   <ul class="service-features-list">
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Cableado estructurado y ponchado Cat6.
+                      <i class="bi bi-check2 bullet-check"></i> Cableado
+                      estructurado y ponchado Cat6.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Configuración de switches y routers Wi-Fi.
+                      <i class="bi bi-check2 bullet-check"></i> Configuración de
+                      switches y routers Wi-Fi.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Conexión compartida de impresoras fiscales.
+                      <i class="bi bi-check2 bullet-check"></i> Conexión
+                      compartida de impresoras fiscales.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Prevención de desconexiones en pasarelas POS.
+                      <i class="bi bi-check2 bullet-check"></i> Prevención de
+                      desconexiones en pasarelas POS.
                     </li>
                   </ul>
                 </div>
@@ -838,12 +954,19 @@
           </div>
 
           <!-- PILAR 2: DESARROLLO WEB Y SOLUCIONES DIGITALES -->
-          <div class="d-flex align-items-center justify-content-between mb-4 flex-wrap gap-2 pt-3">
+          <div
+            class="d-flex align-items-center justify-content-between mb-4 flex-wrap gap-2 pt-3"
+          >
             <div>
-              <span class="badge bg-primary bg-opacity-10 text-primary font-code fw-bold px-3 py-2 rounded-pill">
-                <i class="bi bi-globe-americas me-1"></i> 100% REMOTO PARA TODA VENEZUELA
+              <span
+                class="badge bg-primary bg-opacity-10 text-primary font-code fw-bold px-3 py-2 rounded-pill"
+              >
+                <i class="bi bi-globe-americas me-1"></i> 100% REMOTO PARA TODA
+                VENEZUELA
               </span>
-              <h3 class="h4 font-headline fw-bold text-dark mt-2 mb-0">Desarrollo Web, Hosting & Correo Corporativo</h3>
+              <h3 class="h4 font-headline fw-bold text-dark mt-2 mb-0">
+                Desarrollo Web, Hosting & Correo Corporativo
+              </h3>
             </div>
             <a href="desarrollo-web/" class="btn btn-primary btn-sm">
               <span>Ver Soluciones Web Completas</span>
@@ -856,27 +979,36 @@
             <div class="col-lg-4 col-md-6">
               <div class="service-card card-efecto-luz hover-glow">
                 <div>
-                  <div class="service-icon-wrapper" style="background: #fff7ed; color: #ea580c;">
+                  <div
+                    class="service-icon-wrapper"
+                    style="background: #fff7ed; color: #ea580c"
+                  >
                     <i class="bi bi-window-fullscreen"></i>
                   </div>
                   <h3 class="service-heading">
                     Landing Pages & Sitios Web a Medida
                   </h3>
                   <p class="service-text">
-                    Diseño y desarrollo web moderno enfocado en conversión, velocidad extrema (PageSpeed 95+) y adaptabilidad perfecta a móviles.
+                    Diseño y desarrollo web moderno enfocado en conversión,
+                    velocidad extrema (PageSpeed 95+) y adaptabilidad perfecta a
+                    móviles.
                   </p>
                   <ul class="service-features-list">
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Código limpio sin constructores lentos.
+                      <i class="bi bi-check2 bullet-check"></i> Código limpio
+                      sin constructores lentos.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Carga en menos de 1 segundo en conexiones locales.
+                      <i class="bi bi-check2 bullet-check"></i> Carga en menos
+                      de 1 segundo en conexiones locales.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Integración directa a WhatsApp y formularios.
+                      <i class="bi bi-check2 bullet-check"></i> Integración
+                      directa a WhatsApp y formularios.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Portafolios y catálogos comerciales.
+                      <i class="bi bi-check2 bullet-check"></i> Portafolios y
+                      catálogos comerciales.
                     </li>
                   </ul>
                 </div>
@@ -892,27 +1024,36 @@
             <div class="col-lg-4 col-md-6">
               <div class="service-card card-efecto-luz hover-glow">
                 <div>
-                  <div class="service-icon-wrapper" style="background: #f0fdf4; color: #16a34a;">
+                  <div
+                    class="service-icon-wrapper"
+                    style="background: #f0fdf4; color: #16a34a"
+                  >
                     <i class="bi bi-hdd-rack-fill"></i>
                   </div>
                   <h3 class="service-heading">
                     Dominios, Hosting & Cloudflare SSL
                   </h3>
                   <p class="service-text">
-                    Gestión integral de infraestructura web: compra y delegación de dominios .com y .com.ve, CDN global y certificado SSL gratis.
+                    Gestión integral de infraestructura web: compra y delegación
+                    de dominios .com y .com.ve, CDN global y certificado SSL
+                    gratis.
                   </p>
                   <ul class="service-features-list">
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Configuración de zonas DNS en Cloudflare.
+                      <i class="bi bi-check2 bullet-check"></i> Configuración de
+                      zonas DNS en Cloudflare.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Certificados SSL/HTTPS activos y renovados.
+                      <i class="bi bi-check2 bullet-check"></i> Certificados
+                      SSL/HTTPS activos y renovados.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Alojamiento rápido y seguro en la nube.
+                      <i class="bi bi-check2 bullet-check"></i> Alojamiento
+                      rápido y seguro en la nube.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Protección contra ataques y caídas de servidor.
+                      <i class="bi bi-check2 bullet-check"></i> Protección
+                      contra ataques y caídas de servidor.
                     </li>
                   </ul>
                 </div>
@@ -928,27 +1069,36 @@
             <div class="col-lg-4 col-md-12">
               <div class="service-card card-efecto-luz hover-glow">
                 <div>
-                  <div class="service-icon-wrapper" style="background: #eff6ff; color: #2563eb;">
+                  <div
+                    class="service-icon-wrapper"
+                    style="background: #eff6ff; color: #2563eb"
+                  >
                     <i class="bi bi-envelope-check-fill"></i>
                   </div>
                   <h3 class="service-heading">
                     Correo Corporativo & SEO Técnico
                   </h3>
                   <p class="service-text">
-                    Comunicaciones profesionales blindadas contra spam y posicionamiento orgánico en Google para que tus clientes te encuentren.
+                    Comunicaciones profesionales blindadas contra spam y
+                    posicionamiento orgánico en Google para que tus clientes te
+                    encuentren.
                   </p>
                   <ul class="service-features-list">
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Configuración SPF, DKIM y políticas DMARC.
+                      <i class="bi bi-check2 bullet-check"></i> Configuración
+                      SPF, DKIM y políticas DMARC.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Enrutamiento con Cloudflare Email Routing.
+                      <i class="bi bi-check2 bullet-check"></i> Enrutamiento con
+                      Cloudflare Email Routing.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Indexación en Google Search Console.
+                      <i class="bi bi-check2 bullet-check"></i> Indexación en
+                      Google Search Console.
                     </li>
                     <li>
-                      <i class="bi bi-check2 bullet-check"></i> Datos estructurados Schema.org para Google.
+                      <i class="bi bi-check2 bullet-check"></i> Datos
+                      estructurados Schema.org para Google.
                     </li>
                   </ul>
                 </div>
@@ -1290,10 +1440,13 @@
           >
             <span class="section-tag">COBERTURA TÉCNICA ESTRATÉGICA</span>
             <h2 class="section-title">
-              Presencia en Sitio en La Guaira y Caracas • Remoto en Toda Venezuela
+              Presencia en Sitio en La Guaira y Caracas • Remoto en Toda
+              Venezuela
             </h2>
             <p class="text-secondary fs-6">
-              Rutas de atención técnica continua para emergencias y planes preventivos en el eje capital-costero, y soporte digital remoto a nivel nacional.
+              Rutas de atención técnica continua para emergencias y planes
+              preventivos en el eje capital-costero, y soporte digital remoto a
+              nivel nacional.
             </p>
           </div>
 
@@ -1391,12 +1544,18 @@
               <div class="zone-card border-warning">
                 <div class="zone-header">
                   <h3 class="zone-title">
-                    <i class="bi bi-building text-warning"></i> Caracas (Distrito Capital)
+                    <i class="bi bi-building text-warning"></i> Caracas
+                    (Distrito Capital)
                   </h3>
-                  <span class="zone-eta bg-warning bg-opacity-10 text-dark border-warning">Previa Coordinación</span>
+                  <span
+                    class="zone-eta bg-warning bg-opacity-10 text-dark border-warning"
+                    >Previa Coordinación</span
+                  >
                 </div>
                 <p class="zone-neighborhoods">
-                  Visitas técnicas presenciales para oficinas, firmas contables, clínicas y locales comerciales en el área metropolitana de Caracas.
+                  Visitas técnicas presenciales para oficinas, firmas contables,
+                  clínicas y locales comerciales en el área metropolitana de
+                  Caracas.
                 </p>
                 <div class="zone-sectors">
                   <span class="sector-pill">Chacao / Las Mercedes</span>
@@ -1411,9 +1570,14 @@
           <!-- Banner de Disponibilidad Inmediata y Cobertura Remota -->
           <div class="coverage-banner mt-4">
             <div class="banner-text">
-              <h4>¿Requieres Desarrollo Web, Hosting o Soporte en otro estado?</h4>
+              <h4>
+                ¿Requieres Desarrollo Web, Hosting o Soporte en otro estado?
+              </h4>
               <p>
-                Ofrecemos servicios de diseño web, tiendas, dominios, correo corporativo y soporte remoto a comercios y profesionales en toda Venezuela (Valencia, Maracaibo, Barquisimeto, Maracay y todo el país).
+                Ofrecemos servicios de diseño web, tiendas, dominios, correo
+                corporativo y soporte remoto a comercios y profesionales en toda
+                Venezuela (Valencia, Maracaibo, Barquisimeto, Maracay y todo el
+                país).
               </p>
             </div>
             <div>
@@ -1691,7 +1855,11 @@
                       Línea Directa / WhatsApp
                     </div>
                     <div>
-                      <a href="tel:+584241790942" class="fw-bold text-dark fs-6 text-decoration-none">+58 (424) 179-0942</a>
+                      <a
+                        href="tel:+584241790942"
+                        class="fw-bold text-dark fs-6 text-decoration-none"
+                        >+58 (424) 179-0942</a
+                      >
                     </div>
                   </div>
                 </div>
@@ -1708,7 +1876,11 @@
                       Correo Corporativo
                     </div>
                     <div>
-                      <a href="mailto:contacto@icterus.com.ve?subject=Consulta%20desde%20la%20web" class="fw-bold text-dark fs-6 text-decoration-none">contacto@icterus.com.ve</a>
+                      <a
+                        href="mailto:contacto@icterus.com.ve?subject=Consulta%20desde%20la%20web"
+                        class="fw-bold text-dark fs-6 text-decoration-none"
+                        >contacto@icterus.com.ve</a
+                      >
                     </div>
                   </div>
                 </div>
@@ -1735,13 +1907,16 @@
                 <div class="d-flex align-items-center gap-2 text-warning mb-1">
                   <i class="bi bi-shield-shaded"></i>
                   <span class="fw-bold small font-code text-dark"
-                    >Garantía Icterus</span
+                    >Garantía y Respaldo Operativo</span
                   >
                 </div>
-                <p class="small text-secondary mb-0">
-                  Sin compromisos ni costes ocultos. Si la falla no se
-                  soluciona, no se factura la intervención técnica.
+                <p class="small text-secondary mb-2">
+                  Sin compromisos ni costes ocultos. En reparaciones en sitio, solo pagas cuando el equipo esté 100% probado en tu presencia.
                 </p>
+                <div class="d-flex align-items-center gap-2 text-primary font-code small">
+                  <i class="bi bi-file-earmark-check-fill"></i>
+                  <span>Cotizaciones y comprobantes formales para comercios, aduanas y empresas.</span>
+                </div>
               </div>
             </div>
 
@@ -1842,7 +2017,9 @@
                             🔌 Redes LAN y Cableado Estructurado
                           </option>
                         </optgroup>
-                        <optgroup label="Desarrollo Web & Servicios Digitales (Remoto)">
+                        <optgroup
+                          label="Desarrollo Web & Servicios Digitales (Remoto)"
+                        >
                           <option value="Desarrollo Web / Landing Page">
                             🌐 Creación de Landing Page o Sitio Web
                           </option>
@@ -1942,46 +2119,48 @@
     <!-- ========================================================== -->
     <!-- 10. FOOTER CORPORATIVO (ESTILO LIMPIO Y PROFESIONAL)       -->
     <!-- ========================================================== -->
-    <footer class="corporate-footer" role="contentinfo">
-      <div class="container-xl">
-        <div class="row g-4 justify-content-between">
-          <!-- Columna 1: Branding y Propósito -->
-          <div class="col-lg-4 col-md-6 footer-brand">
-            <div class="d-flex align-items-center gap-2 mb-3">
-              <img
-                src="img/logo_icterus-Photoroom.png"
-                alt="Logo Icterus Oficial"
-                class="footer-logo"
-                width="46"
-                height="46"
-              />
-              <div>
-                <span class="brand-title-footer"
-                  >ICTERUS<span class="brand-dot">.</span></span
-                >
-                <div
-                  class="font-code text-secondary small"
-                  style="font-size: 0.7rem; letter-spacing: 0.1em"
-                >
-                  TECHNOLOGICAL SOLUTIONS
+      <footer class="corporate-footer" role="contentinfo">
+        <div class="container-xl">
+          <div class="row g-4 justify-content-between">
+            <!-- Columna 1: Branding y Propósito -->
+            <div class="col-lg-4 col-md-6 footer-brand">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <img
+                  src="img/logo_icterus-Photoroom.png"
+                  alt="Logo Icterus Oficial"
+                  class="footer-logo"
+                  width="46"
+                  height="46"
+                />
+                <div>
+                  <span class="brand-title-footer"
+                    >ICTERUS<span class="brand-dot">.</span></span
+                  >
+                  <div
+                    class="font-code text-secondary small"
+                    style="font-size: 0.7rem; letter-spacing: 0.1em"
+                  >
+                    TECHNOLOGICAL SOLUTIONS
+                  </div>
                 </div>
               </div>
+              <p class="footer-desc">
+                Soporte técnico en sitio para empresas y comercios en La Guaira y
+                Caracas. Desarrollo web profesional, dominios, hosting y correo
+                corporativo 100% remoto para toda Venezuela.
+              </p>
+              <div class="font-code small text-warning-emphasis fw-bold mt-2">
+                <i class="bi bi-person-fill-check me-1"></i> Especialista a cargo:
+                José Rodríguez
+              </div>
             </div>
-            <p class="footer-desc">
-              Soporte técnico en sitio para empresas y comercios en La Guaira y Caracas. Desarrollo web profesional, dominios, hosting y correo corporativo 100% remoto para toda Venezuela.
-            </p>
-            <div class="font-code small text-warning-emphasis fw-bold mt-2">
-              <i class="bi bi-person-fill-check me-1"></i> Especialista a cargo:
-              José Rodríguez
-            </div>
-          </div>
 
-          <!-- Columna 2: Enlaces Rápidos -->
-          <div class="col-lg-2 col-md-6 col-6">
-            <h4 class="footer-title">Navegación</h4>
-            <ul class="footer-links">
-              <li>
-                <a href="#inicio"><i class="bi bi-chevron-right"></i> Inicio</a>
+            <!-- Columna 2: Enlaces Rápidos -->
+            <div class="col-lg-2 col-md-6 col-6">
+              <h4 class="footer-title">Navegación</h4>
+              <ul class="footer-links">
+                <li>
+                <a href="/"><i class="bi bi-chevron-right"></i> Inicio</a>
               </li>
               <li>
                 <a href="soporte-tecnico/"
@@ -2057,16 +2236,33 @@
             <ul class="footer-contact-list">
               <li>
                 <i class="bi bi-whatsapp"></i>
-                <span><strong>WhatsApp:</strong> <a href="https://wa.me/584241790942" target="_blank" rel="noopener noreferrer" class="text-decoration-none text-secondary">+58 (424) 179-0942</a></span>
+                <span
+                  ><strong>WhatsApp:</strong>
+                  <a
+                    href="https://wa.me/584241790942"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-decoration-none text-secondary"
+                    >+58 (424) 179-0942</a
+                  ></span
+                >
               </li>
               <li>
                 <i class="bi bi-envelope-at-fill"></i>
-                <span><strong>Email:</strong> <a href="mailto:contacto@icterus.com.ve" class="text-decoration-none text-secondary">contacto@icterus.com.ve</a></span>
+                <span
+                  ><strong>Email:</strong>
+                  <a
+                    href="mailto:contacto@icterus.com.ve"
+                    class="text-decoration-none text-secondary"
+                    >contacto@icterus.com.ve</a
+                  ></span
+                >
               </li>
               <li>
                 <i class="bi bi-geo-alt-fill"></i>
                 <span
-                  ><strong>Ubicación:</strong> La Guaira & Caracas (Presencial) • Venezuela (Remoto)</span
+                  ><strong>Ubicación:</strong> La Guaira & Caracas (Presencial)
+                  • Venezuela (Remoto)</span
                 >
               </li>
               <li>

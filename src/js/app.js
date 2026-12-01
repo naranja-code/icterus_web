@@ -164,6 +164,14 @@ _Enviado desde https://icterus.com.ve - Atención directa José Rodríguez_`;
         waDirectBtn.setAttribute("href", fullWaUrl);
       }
 
+      // Evento de Conversión para Google Tag Manager / GA4
+      trackEvent("generate_lead", {
+        lead_service: servicio,
+        lead_location: zona,
+        client_name: nombre,
+        client_company: negocio
+      });
+
       // Animación de estado de éxito
       const submitBtn = diagnosticForm.querySelector("button[type='submit']");
       if (submitBtn) {
@@ -178,16 +186,53 @@ _Enviado desde https://icterus.com.ve - Atención directa José Rodríguez_`;
         if (formCard) formCard.style.display = "none";
         if (successBox) successBox.classList.add("show");
 
-        // Abrir WhatsApp en nueva pestaña de forma natural
-        window.open(fullWaUrl, "_blank", "noopener,noreferrer");
+        // Detección móvil para evitar bloqueo de popups en iOS Safari y Chrome
+        const isMobileDevice = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        if (isMobileDevice) {
+          window.location.href = fullWaUrl;
+        } else {
+          window.open(fullWaUrl, "_blank", "noopener,noreferrer");
+        }
 
         if (submitBtn) {
           submitBtn.disabled = false;
           submitBtn.innerHTML = `<span>Solicitar Diagnóstico y Contacto Prioritario</span>`;
         }
-      }, 700);
+      }, 500);
     });
   }
+
+  // Medición de clics para Google Tag Manager
+  function trackEvent(eventName, eventParams = {}) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: eventName,
+      ...eventParams
+    });
+  }
+
+  // Tracking automático de canales de conversión
+  document.querySelectorAll('a[href*="wa.me"]').forEach((waLink) => {
+    waLink.addEventListener("click", () => {
+      const location = waLink.closest(".header-navbar") ? "navbar" :
+                       waLink.closest(".hero-section") ? "hero" :
+                       waLink.closest(".btn-whatsapp-float") ? "floating_button" :
+                       waLink.closest("footer") ? "footer" : "body_cta";
+      trackEvent("whatsapp_click", { button_location: location });
+    });
+  });
+
+  document.querySelectorAll('a[href^="tel:"]').forEach((telLink) => {
+    telLink.addEventListener("click", () => {
+      trackEvent("phone_call_click", { phone: telLink.getAttribute("href") });
+    });
+  });
+
+  document.querySelectorAll('a[href^="mailto:"]').forEach((mailLink) => {
+    mailLink.addEventListener("click", () => {
+      trackEvent("email_click", { email: mailLink.getAttribute("href") });
+    });
+  });
 
   // Botón para resetear formulario
   if (resetFormBtn) {
