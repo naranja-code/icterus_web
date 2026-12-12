@@ -14,17 +14,17 @@ interface Props {
 }
 
 const {
-  formTitle = "Solicitud de Diagnóstico & Cotización",
+  formTitle = "Solicitud de Diagnóstico & Atención",
   formHeadingTag = "h3",
-  formSubtitle = "Indícanos los detalles de tu local para despachar la atención correspondiente.",
-  negocioLabel = "Nombre del Comercio / Empresa *",
-  detalleLabel = "Describe brevemente la falla o requerimiento",
-  detallePlaceholder = "Ej: La impresora láser atasca el papel en la bandeja 2 y la PC de la caja secundaria está lenta al cobrar...",
-  submitLabel = "Solicitar Diagnóstico y Contacto Prioritario",
+  formSubtitle = "Indícanos los datos de tu pequeña empresa o comercio y la ubicación de tu local para coordinar la atención.",
+  negocioLabel = "Nombre de la Empresa / Comercio *",
+  detalleLabel = "Describe brevemente el equipo o requerimiento",
+  detallePlaceholder = "Ej: Impresora láser con atascos o manchas, computadora de escritorio o laptop con fallas, o consulta de plan presencial...",
+  submitLabel = "Preparar Solicitud por Correo",
   showSecurityNote = true,
-  successTitle = "¡Solicitud Generada con Éxito!",
-  successDescription = "Hemos preparado tu ticket técnico y abierto tu conversación de WhatsApp con José Rodríguez para coordinar la atención en tu comercio.",
-  waButtonLabel = "Abrir WhatsApp Nuevamente",
+  successTitle = "¡Solicitud Preparada con Éxito!",
+  successDescription = "Hemos organizado los datos de tu solicitud hacia contacto@icterus.com.ve. Respuesta en máximo 24 horas dentro de nuestro horario laboral (lunes a viernes, 8:00 a. m. a 5:00 p. m.).",
+  waButtonLabel = "Abrir Correo Nuevamente",
 } = Astro.props;
 
 const HeadingTag = formHeadingTag;
@@ -57,74 +57,71 @@ const HeadingTag = formHeadingTag;
           type="text"
           class="form-control"
           id="formNegocio"
-          placeholder="Ej: Bodegón La Costa / Aduana X"
+          placeholder="Ej: Comercio / Oficina / Aduana"
           required
         />
       </div>
 
       <div class="col-md-6">
-        <label for="formZona" class="form-label">Ubicación / Modalidad *</label>
+        <label for="formZona" class="form-label">Ubicación Exacta del Local *</label>
         <select class="form-select" id="formZona" required>
           <option value="" disabled selected>
-            Selecciona tu ubicación o modalidad...
+            Selecciona tu zona en La Guaira o Caracas...
           </option>
-          <optgroup label="Soporte Técnico Presencial">
+          <optgroup label="Toda La Guaira (Carayaca a Caribe / Naiguatá)">
+            <option value="Carayaca (La Guaira)">
+              Carayaca (La Guaira)
+            </option>
             <option value="Catia La Mar / Urimare (La Guaira)">
               Catia La Mar / Urimare (La Guaira)
             </option>
-            <option value="Maiquetía (La Guaira)">
-              Maiquetía (La Guaira)
+            <option value="Maiquetía / La Guaira (La Guaira)">
+              Maiquetía / La Guaira
             </option>
-            <option value="La Guaira (Puerto / Casco Central)">
-              La Guaira (Puerto / Casco Central)
+            <option value="Macuto / Caraballeda (La Guaira)">
+              Macuto / Caraballeda (La Guaira)
             </option>
-            <option value="Caraballeda / Macuto">
-              Caraballeda / Macuto
-            </option>
-            <option value="Caracas (Distrito Capital / Miranda)">
-              Caracas (Distrito Capital / Miranda)
+            <option value="Caribe / Naiguatá (La Guaira)">
+              Caribe / Naiguatá (La Guaira)
             </option>
           </optgroup>
-          <optgroup label="Servicios Digitales y Web">
-            <option value="Toda Venezuela (100% Remoto)">
-              🌐 Toda Venezuela (100% Remoto)
+          <optgroup label="Caracas">
+            <option value="Zona Central de Caracas">
+              Zona Central de Caracas
             </option>
           </optgroup>
         </select>
       </div>
 
       <div class="col-md-6">
-        <label for="formServicio" class="form-label">Servicio Requerido *</label>
+        <label for="formServicio" class="form-label">Servicio o Modalidad *</label>
         <select class="form-select" id="formServicio" required>
           <option value="" disabled selected>
-            ¿Qué servicio necesitas?...
+            ¿Qué servicio o plan necesitas?...
           </option>
-          <optgroup label="Hardware e Infraestructura Presencial">
-            <option value="Urgencia Técnica Inmediata">
-              🚨 Urgencia Técnica Inmediata (Presencial)
+          <optgroup label="Servicios Técnicos Presenciales">
+            <option value="Consultoría IT y puesta en marcha">
+              Consultoría IT y puesta en marcha
             </option>
-            <option value="Mantenimiento de Impresora Láser">
-              🖨️ Mantenimiento de Impresora Láser
+            <option value="Reparación y mantenimiento de impresoras láser">
+              Reparación y mantenimiento de impresoras láser
             </option>
-            <option value="Soporte de PCs / Cajas de Cobro">
-              💻 Soporte de PCs / Cajas de Cobro
+            <option value="Reparación y mantenimiento de computadoras de escritorio">
+              Reparación y mantenimiento de computadoras de escritorio
             </option>
-            <option value="Plan Preventivo Mensual">
-              🛡️ Cotizar Plan Preventivo Mensual
-            </option>
-            <option value="Redes LAN y Cableado">
-              🔌 Redes LAN y Cableado Estructurado
+            <option value="Reparación y mantenimiento de laptops">
+              Reparación y mantenimiento de laptops
             </option>
           </optgroup>
-          <optgroup label="Desarrollo Web & Servicios Digitales (Remoto)">
-            <option value="Desarrollo Web / Landing Page">
-              🌐 Creación de Landing Page o Sitio Web
+          <optgroup label="Modalidades y Planes Presenciales">
+            <option value="Atención Inmediata">
+              Atención Inmediata
             </option>
-            <option value="Dominios, Hosting y Cloudflare">
-              ☁️ Configuración de Dominio, Hosting y SSL
+            <option value="Plan de Mantenimiento">
+              Plan de Mantenimiento
             </option>
-            <option value="Correo Corporativo y SEO Técnico">
-              📧 Correo Corporativo (SPF/DKIM) y SEO Técnico
+            <option value="Plan Empresa">
+              Plan Empresa
             </option>
           </optgroup>
         </select>
@@ -142,16 +139,15 @@ const HeadingTag = formHeadingTag;
 
       <div class="col-12 mt-4">
         <button type="submit" class="btn btn-primary w-100 py-3 fs-6">
-          <i class="bi bi-send-fill me-1"></i>
+          <i class="bi bi-envelope-fill me-1"></i>
           <span>{submitLabel}</span>
         </button>
         {
           showSecurityNote && (
             <div class="text-center mt-2">
               <span class="text-secondary small" style="font-size: 0.78rem">
-                <i class="bi bi-lock-fill text-warning me-1" />
-                Conexión directa vía WhatsApp oficial de Icterus con José
-                Rodríguez.
+                <i class="bi bi-clock-history text-warning me-1" />
+                Canal principal por correo (contacto@icterus.com.ve) • Lun–Vie 8:00 a. m. a 5:00 p. m. • Respuesta máx. 24h.
               </span>
             </div>
           )
@@ -178,12 +174,10 @@ const HeadingTag = formHeadingTag;
   <div class="d-flex justify-content-center gap-3 flex-wrap">
     <a
       id="waDirectLaunchBtn"
-      href="#"
-      target="_blank"
-      rel="noopener noreferrer"
+      href="mailto:contacto@icterus.com.ve"
       class="btn btn-primary px-4 py-2"
     >
-      <i class="bi bi-whatsapp"></i>
+      <i class="bi bi-envelope-at-fill"></i>
       <span>{waButtonLabel}</span>
     </a>
     <button type="button" id="resetFormBtn" class="btn btn-dark px-4 py-2">
@@ -192,3 +186,63 @@ const HeadingTag = formHeadingTag;
     </button>
   </div>
 </div>
+
+<script is:inline>
+  document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("diagnosticForm");
+    const formCard = document.getElementById("formCard");
+    const successBox = document.getElementById("formSuccessBox");
+    const mailLaunchBtn = document.getElementById("waDirectLaunchBtn");
+    const resetBtn = document.getElementById("resetFormBtn");
+
+    if (!form) return;
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const nombre = document.getElementById("formNombre").value.trim();
+      const negocio = document.getElementById("formNegocio").value.trim();
+      const zona = document.getElementById("formZona").value;
+      const servicio = document.getElementById("formServicio").value;
+      const detalle = document.getElementById("formDetalle").value.trim();
+
+      if (!nombre || !negocio || !zona || !servicio) {
+        form.reportValidity();
+        return;
+      }
+
+      const asunto = `Solicitud Icterus - ${servicio} (${negocio})`;
+      const cuerpo = [
+        "Hola Icterus, envío esta solicitud de atención:",
+        `• Nombre: ${nombre}`,
+        `• Empresa / Comercio: ${negocio}`,
+        `• Ubicación exacta del local: ${zona}`,
+        `• Servicio / Modalidad: ${servicio}`,
+        `• Detalles / Foto de referencia: ${detalle || "Sin detalles adicionales"}`
+      ].join("\n");
+
+      const mailtoUrl =
+        `mailto:contacto@icterus.com.ve?subject=${encodeURIComponent(asunto)}` +
+        `&body=${encodeURIComponent(cuerpo)}`;
+
+      if (mailLaunchBtn) {
+        mailLaunchBtn.href = mailtoUrl;
+      }
+
+      if (formCard && successBox) {
+        formCard.style.display = "none";
+        successBox.style.display = "block";
+      }
+
+      window.location.href = mailtoUrl;
+    });
+
+    if (resetBtn && formCard && successBox) {
+      resetBtn.addEventListener("click", () => {
+        form.reset();
+        successBox.style.display = "none";
+        formCard.style.display = "block";
+      });
+    }
+  });
+</script>
