@@ -1,36 +1,206 @@
 ---
-import Header from "../components/header.astro";
-import Footer from "../components/footer.astro";
 import Layout from "../layouts/Layout.astro";
-// componentes
-import BarraCapacidadesTecnicas from "../components/index/barraCapacidadesTecnicas.astro";
-import BarraConfianza from "../components/index/barraConfianza.astro";
-import Cobertura from "../components/index/cobertura.astro";
-import Formulario from "../components/index/formulario.astro";
 import Hero from "../components/index/hero.astro";
+import BarraConfianza from "../components/index/barraConfianza.astro";
+import BarraCapacidadesTecnicas from "../components/index/barraCapacidadesTecnicas.astro";
+import SobreMi from "../components/index/sobreMi.astro";
+import ServiciosEspecializados from "../components/index/serviciosEspecializados.astro";
+import SectoresAtendidos from "../components/index/sectoresAtendidos.astro";
 import Metodologia from "../components/index/metodologia.astro";
 import Planes from "../components/index/planes.astro";
+import Cobertura from "../components/index/cobertura.astro";
 import PreguntasFrecuentes from "../components/index/preguntasFrecuentes.astro";
-import SectoresAtendidos from "../components/index/sectoresAtendidos.astro";
-import ServiciosEspecializados from "../components/index/serviciosEspecializados.astro";
-import SobreMi from "../components/index/sobreMi.astro";
+import Formulario from "../components/index/formulario.astro";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": ["ProfessionalService", "LocalBusiness"],
+    "@id": "https://icterus.com.ve/#organization",
+    name: "Icterus - Servicios Técnicos IT y Desarrollo Web",
+    alternateName: "Icterus Soluciones Tecnológicas",
+    url: "https://icterus.com.ve/",
+    logo: "https://icterus.com.ve/img/logo_icterus-Photoroom.png",
+    image: "https://icterus.com.ve/img/logo_icterus-Photoroom.png",
+    telephone: "+584241790942",
+    email: "contacto@icterus.com.ve",
+    priceRange: "$$",
+    description:
+      "Soporte técnico y mantenimiento de impresoras láser y computadoras en La Guaira y Caracas. Desarrollo web, dominios, hosting y correo corporativo remoto en toda Venezuela.",
+    founder: {
+      "@type": "Person",
+      name: "José Rodríguez",
+      jobTitle: "TSU en Informática & Desarrollador Web",
+      alumniOf: {
+        "@type": "EducationalOrganization",
+        name: "Universidad Nacional Experimental de la Gran Caracas (UNEXCA)",
+      },
+    },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Catia La Mar / Urimare",
+      addressLocality: "Catia La Mar",
+      addressRegion: "La Guaira",
+      addressCountry: "VE",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 10.6014,
+      longitude: -66.9328,
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+        ],
+        opens: "08:00",
+        closes: "18:00",
+      },
+    ],
+    areaServed: [
+      {
+        "@type": "AdministrativeArea",
+        name: "Estado La Guaira",
+        containsPlace: [
+          { "@type": "City", name: "Catia La Mar" },
+          { "@type": "City", name: "Maiquetía" },
+          { "@type": "City", name: "Urimare" },
+          { "@type": "City", name: "Caraballeda" },
+          { "@type": "City", name: "La Guaira" },
+        ],
+      },
+      {
+        "@type": "City",
+        name: "Caracas",
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: "Distrito Capital",
+        },
+      },
+      {
+        "@type": "Country",
+        name: "Venezuela",
+        description:
+          "Cobertura 100% remota para Desarrollo Web, Dominios, Hosting y Correo Corporativo",
+      },
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Catálogo de Servicios Icterus",
+      itemListElement: [
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Soporte Técnico Presencial y Mantenimiento de Impresoras Láser",
+            description:
+              "Limpieza de fusores, cambio de rodillos de arrastre, diagnóstico de hardware y mantenimiento preventivo/correctivo en sitio en La Guaira y Caracas.",
+            areaServed: ["La Guaira", "Caracas"],
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Mantenimiento y Blindaje de PCs y Redes Locales",
+            description:
+              "Optimización contra salitre, reparación de hardware, respaldo fiscal y cableado LAN en La Guaira y Caracas.",
+            areaServed: ["La Guaira", "Caracas"],
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Desarrollo Web, Landing Pages y Portafolios a Medida",
+            description:
+              "Diseño y programación de sitios web ultrarrápidos, optimizados para conversión y SEO técnico con despliegue en la nube.",
+            areaServed: "Venezuela",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Configuración de Dominios, Hosting y Correo Corporativo",
+            description:
+              "Gestión de zonas DNS, enrutamiento de correo corporativo con SPF, DKIM, DMARC y SSL gratuito en Cloudflare.",
+            areaServed: "Venezuela",
+          },
+        },
+      ],
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "¿En cuánto tiempo puedes llegar a mi negocio si tengo una emergencia técnica?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Para comercios ubicados en Catia La Mar y Maiquetía, el tiempo de respuesta presencial promedio es de 20 a 35 minutos. En La Guaira y Caraballeda, el desplazamiento toma entre 30 y 50 minutos. En Caracas se atienden visitas presenciales coordinadas.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "¿Qué tipos y marcas de impresoras láser atiendes en La Guaira y Caracas?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Atendemos impresoras láser monocromáticas y multifuncionales corporativas: HP LaserJet, Canon, Brother, Xerox, Epson y Samsung. Resolvemos rodillos gastados, atascos de papel, fallas de película fusora, thermistor y configuración en red local.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "¿El mantenimiento de computadoras pone en riesgo mis datos contables o de facturación?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Absolutamente no. Nuestro protocolo técnico inicia con una verificación y respaldo seguro de bases de datos contables (Saint, A2, Profit Plus, Valery), archivos fiscales y sistemas administrativos antes de intervenir el hardware.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "¿Cómo funciona exactamente el Plan Preventivo Mensual?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "El plan contempla visitas mensuales programadas a tu local para limpieza profunda interna contra polvo y salitre marino, lubricación de rodillos, chequeo de pasta térmica y diagnóstico de software, además de prioridad de atención en menos de 90 minutos ante cualquier contingencia.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "¿Trabajas con empresas aduaneras y de carga con alto volumen de trabajo?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Sí. Contamos con amplia experiencia atendiendo agencias aduaneras en La Guaira y Maiquetía donde la emisión de manifiestos, guías aéreas y documentos de nacionalización no puede detenerse bajo ningún concepto.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "¿Qué garantía tienen los servicios y repuestos suministrados?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Todo servicio técnico cuenta con Garantía de Operatividad 100%: el equipo se entrega probado y calibrado en tu presencia. Los componentes y repuestos instalados cuentan con garantía de reposición directa ante desperfectos de fábrica.",
+        },
+      },
+    ],
+  },
+];
 ---
 
-<Layout>
-  <Header />
+<Layout includeGeo={true} mainId="inicio" schemas={schemas}>
   <Hero />
-  <BarraConfianza />
-  <BarraCapacidadesTecnicas />
   <SobreMi />
-  <Cobertura />
-  <Metodologia />
-  <PreguntasFrecuentes />
-  <Planes />
-  <SectoresAtendidos />
+  <BarraCapacidadesTecnicas />
   <ServiciosEspecializados />
-  <Formulario />
-  <Footer />
+  <BarraConfianza />
+  <Planes />
+  <PreguntasFrecuentes />
+  <Formulario /> 
 </Layout>

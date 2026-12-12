@@ -4,6 +4,8 @@
  * Autor: José Rodríguez / Icterus
  */
 
+import * as bootstrap from "bootstrap";
+
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Número oficial de WhatsApp de Icterus (Configurable)
   const WHATSAPP_PHONE = "584241790942"; // Reemplazar con el número real de WhatsApp de José Rodríguez
@@ -136,6 +138,11 @@ document.addEventListener("DOMContentLoaded", () => {
     diagnosticForm.addEventListener("submit", (e) => {
       e.preventDefault();
 
+      if (!diagnosticForm.checkValidity()) {
+        diagnosticForm.classList.add("was-validated");
+        return;
+      }
+
       // Recolección de datos
       const nombre = document.getElementById("formNombre")?.value.trim() || "";
       const negocio = document.getElementById("formNegocio")?.value.trim() || "";
@@ -237,7 +244,10 @@ _Enviado desde https://icterus.com.ve - Atención directa José Rodríguez_`;
   // Botón para resetear formulario
   if (resetFormBtn) {
     resetFormBtn.addEventListener("click", () => {
-      if (diagnosticForm) diagnosticForm.reset();
+      if (diagnosticForm) {
+        diagnosticForm.reset();
+        diagnosticForm.classList.remove("was-validated");
+      }
       if (successBox) successBox.classList.remove("show");
       if (formCard) formCard.style.display = "block";
     });

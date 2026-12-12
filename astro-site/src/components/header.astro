@@ -1,4 +1,41 @@
 ---
+interface HeaderCta {
+  href: string;
+  label: string;
+  variant?: "emergency" | "primary";
+  showDot?: boolean;
+}
+
+interface Props {
+  cta?: HeaderCta;
+}
+
+const defaultCta: HeaderCta = {
+  href: "https://wa.me/584241790942?text=Hola%20Jos%C3%A9%20(Icterus),%20tengo%20una%20emergencia%20t%C3%A9cnica%20en%20mi%20negocio%20en%20La%20Guaira.",
+  label: "Urgencia Técnica",
+  variant: "emergency",
+  showDot: true,
+};
+
+const { cta = defaultCta } = Astro.props;
+const currentPath = Astro.url.pathname.endsWith("/")
+  ? Astro.url.pathname
+  : `${Astro.url.pathname}/`;
+const isHome = currentPath === "/";
+
+const navItems = [
+  { href: "/", label: "Inicio" },
+  { href: "/servicios/", label: "Servicios" },
+  { href: "/planes/", label: "Planes" },
+  // { href: "/desarrollo-web/", label: "Desarrollo Web" },
+  // { href: "/portafolio/", label: "Portafolio" },
+  { href: "/contacto/", label: "Contacto" },
+];
+
+const ctaBtnClass =
+  cta.variant === "primary"
+    ? "btn btn-primary btn-sm py-2 px-3"
+    : "btn btn-emergency btn-sm py-2 px-3";
 ---
 
 <header>
@@ -11,11 +48,13 @@
       <!-- Brand Logo Oficial (Turpial minimalista sin ojos) -->
       <a
         class="navbar-brand"
-        href="#inicio"
-        title="Icterus - Soluciones Tecnológicas"
+        href={isHome ? "#inicio" : "/"}
+        title={
+          isHome ? "Icterus - Soluciones Tecnológicas" : "Icterus - Inicio"
+        }
       >
         <img
-          src="../img/logo_icterus.png"
+          src="/img/Logo_icterus_sin_Fondo2.png"
           alt="Logotipo Icterus - Turpial"
           class="brand-logo-img"
           width="46"
@@ -26,7 +65,7 @@
           <span class="brand-title">
             ICTERUS<span class="brand-dot">.</span>
           </span>
-          <span class="brand-subtitle">Servicios Técnicos IT</span>
+          <span class="brand-subtitle">Soluciones Tecnologicas</span>
         </div>
       </a>
 
@@ -45,61 +84,45 @@
 
       <!-- Enlaces y CTA -->
       <div class="collapse navbar-collapse" id="navbarCollapse">
-        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
-          <!-- <li class="nav-item">
-                <a class="nav-link" href="#servicios">Servicios</a>
-              </li> -->
-          <li class="nav-item">
-            <a class="nav-link" href="/">
-              Inicio
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="soporte-tecnico/">
-              Soporte Presencial
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="desarrollo-web/">
-              Desarrollo Web
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="portafolio/">
-              Portafolio
-            </a>
-          </li>
-          <!-- <li class="nav-item">
-                <a class="nav-link" href="#especialista">El Especialista</a>
-              </li> -->
-          <!-- <li class="nav-item">
-                <a class="nav-link" href="#planes">Planes</a>
-              </li>
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2 align-items-lg-center">
+          {navItems.map((item) => {
+            const isActive = currentPath === item.href;
+            return (
               <li class="nav-item">
-                <a class="nav-link" href="#cobertura">Cobertura</a>
-              </li> -->
-          <li class="nav-item">
-            <a class="nav-link" href="contacto/">
-              Contacto
-            </a>
-          </li>
+                <a
+                  class:list={[
+                    "nav-link",
+                    { "active fw-bold text-primary": isActive },
+                  ]}
+                  href={item.href}
+                  aria-current={isActive ? "page" : undefined}
+                >
+                  {item.label}
+                </a>
+              </li>
+            );
+          })}
         </ul>
 
-        <div class="navbar-cta">
+        <!-- <div class="navbar-cta">
           <a
-            href="https://wa.me/584241790942?text=Hola%20Jos%C3%A9%20(Icterus),%20tengo%20una%20emergencia%20t%C3%A9cnica%20en%20mi%20negocio%20en%20La%20Guaira."
+            href={cta.href}
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn-emergency btn-sm py-2 px-3"
+            class={ctaBtnClass}
           >
-            <span
-              class="active-dot bg-warning"
-              style="width: 8px; height: 8px"
-            ></span>
+            {
+              cta.showDot && (
+                <span
+                  class="active-dot bg-warning"
+                  style="width: 8px; height: 8px"
+                />
+              )
+            }
             <i class="bi bi-whatsapp"></i>
-            <span>Urgencia Técnica</span>
+            <span>{cta.label}</span>
           </a>
-        </div>
+        </div> -->
       </div>
     </div>
   </nav>

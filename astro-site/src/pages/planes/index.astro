@@ -1,0 +1,319 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const headerCta = {
+  href: "/contacto/",
+  label: "Solicitar Plan o Evaluación",
+  variant: "primary" as const,
+  showDot: false,
+};
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: "Planes de Atención y Mantenimiento Presencial | Icterus Soluciones Tecnológicas",
+    url: "https://icterus.com.ve/planes/",
+    description:
+      "Modalidades de soporte técnico, mantenimiento preventivo y correctivo y planes empresariales presenciales en La Guaira y zona central de Caracas para pequeñas empresas.",
+  },
+];
+---
+
+<Layout
+  title="Planes de Atención y Mantenimiento Presencial | Icterus Soluciones Tecnológicas"
+  description="Conoce las modalidades de atención puntual, plan de mantenimiento mensual y plan empresa de Icterus en toda La Guaira y zona central de Caracas sin área interna de IT."
+  keywords="planes mantenimiento it la guaira, soporte tecnico pymes caracas, mantenimiento impresoras laser y pc, atencion presencial la guaira, planes soporte empresarial"
+  canonical="https://icterus.com.ve/planes/"
+  ogTitle="Planes de Atención y Mantenimiento Presencial | Icterus"
+  ogDescription="Esquemas presenciales para pequeñas empresas en La Guaira y zona central de Caracas, con respuesta en máximo 24 horas en horario laboral."
+  twitterTitle="Planes Presenciales | Icterus Soluciones Tecnológicas"
+  twitterDescription="Atención puntual, mantenimiento mensual y plan empresa en sitio para pymes en La Guaira y Caracas."
+  headerCta={headerCta}
+  schemas={schemas}
+>
+  <!-- HERO SECTION -->
+  <section class="hero-section py-5">
+    <div class="container-xl">
+      <div class="badge-orange mb-3 mt-5">
+        <span class="active-dot"></span>
+        <span>
+          Modalidades Presenciales • La Guaira y Zona Central de Caracas
+        </span>
+      </div>
+
+      <h1 class="hero-h1 mb-3">
+        <span class="highlight-orange">Planes de Atención </span> y
+        Mantenimiento para Pequeñas Empresas
+      </h1>
+
+      <p class="hero-subtitle mb-4" style="max-width: 820px">
+        En <strong>Icterus Soluciones Tecnológicas</strong> estructuramos
+        nuestras modalidades para que comercios, oficinas y pymes sin
+        departamento interno de soporte técnico mantengan su continuidad
+        operativa, con respuesta en máximo 24 horas en horario laboral (lunes a
+        viernes, de 8:00 a. m. a 5:00 p. m.).
+      </p>
+
+      <div class="d-flex flex-wrap gap-2 pt-2">
+        <a href="#modalidades-planes" class="btn btn-primary btn-sm">
+          Ver Modalidades de Atención
+        </a>
+        <a href="/servicios/" class="btn btn-outline-secondary btn-sm">
+          Explorar Detalle de Servicios
+        </a>
+        <a href="/contacto/" class="btn btn-outline-secondary btn-sm">
+          Ir a Contacto por Correo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALIDADES DE ATENCIÓN (SIN PRECIOS AÚN) -->
+  <section id="modalidades-planes" class="py-5 bg-light">
+    <div class="container-xl">
+      <div class="mb-4" style="max-width: 780px">
+        <h2 class="h3 fw-bold text-dark mb-2">
+          Tres Esquemas Adaptados a Tu Operación
+        </h2>
+        <p class="text-secondary mb-0">
+          Elige entre una intervención puntual ante una falla o un esquema
+          mensual con visitas recurrentes de mantenimiento preventivo y
+          correctivo.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Modalidad 1: Atención Inmediata -->
+        <div class="col-lg-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+            <div class="p-4 bg-white h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="badge bg-primary bg-opacity-10 text-primary font-code fw-bold px-3 py-1 rounded-pill">
+                    Puntual / Incidente
+                  </span>
+                  <span class="text-muted small fw-bold font-code">
+                    Cotización a medida
+                  </span>
+                </div>
+                <h3 class="h4 fw-bold text-dark mb-2">Atención Inmediata</h3>
+                <p class="text-secondary small mb-3">
+                  Pensada para resolver una falla o incidencia puntual sin
+                  compromiso mensual, enfocándonos en diagnosticar y dejar el
+                  equipo operativo en el menor tiempo posible.
+                </p>
+                <ul class="text-secondary small ps-3 mb-4">
+                  <li class="mb-1">
+                    Respuesta en máximo 24 horas dentro del horario laboral
+                    (lun. a vie., 8:00 a. m. a 5:00 p. m.).
+                  </li>
+                  <li class="mb-1">
+                    Revisión y reparación presencial de computadoras de
+                    escritorio, laptops o impresoras láser.
+                  </li>
+                  <li>
+                    Ideal cuando necesitas resolver un fallo específico en tu
+                    local o puesto de trabajo.
+                  </li>
+                </ul>
+              </div>
+              <a href="/contacto/" class="btn btn-outline-primary btn-sm w-100">
+                <span>Solicitar Atención Puntual</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modalidad 2: Plan de Mantenimiento -->
+        <div class="col-lg-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+            <div class="p-4 bg-white h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="badge bg-warning bg-opacity-10 text-warning-emphasis font-code fw-bold px-3 py-1 rounded-pill">
+                    Mensual • 2 Visitas/Mes
+                  </span>
+                  <span class="text-muted small fw-bold font-code">
+                    Propuesta mensual
+                  </span>
+                </div>
+                <h3 class="h4 fw-bold text-dark mb-2">Plan de Mantenimiento</h3>
+                <p class="text-secondary small mb-3">
+                  Esquema recurrente con mantenimiento preventivo y correctivo
+                  dos veces al mes para anticipar fallas y dar seguimiento real
+                  a tus equipos.
+                </p>
+                <ul class="text-secondary small ps-3 mb-4">
+                  <li class="mb-1">
+                    Dos visitas al mes de mantenimiento preventivo y correctivo
+                    en sitio.
+                  </li>
+                  <li class="mb-1">
+                    Gestión, provisión e instalación de piezas y consumibles
+                    según corresponda (computadoras o impresoras).
+                  </li>
+                  <li>
+                    Seguimiento continuo para sostener la estabilidad diaria del
+                    sistema informático.
+                  </li>
+                </ul>
+              </div>
+              <a href="/contacto/" class="btn btn-outline-primary btn-sm w-100">
+                <span>Cotizar Plan de Mantenimiento</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modalidad 3: Plan Empresa -->
+        <div class="col-lg-4">
+          <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+            <div class="p-4 bg-white h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="badge bg-info bg-opacity-10 text-info font-code fw-bold px-3 py-1 rounded-pill">
+                    Integral
+                  </span>
+                  <span class="text-muted small fw-bold font-code">
+                    Propuesta empresarial
+                  </span>
+                </div>
+                <h3 class="h4 fw-bold text-dark mb-2">Plan Empresa</h3>
+                <p class="text-secondary small mb-3">
+                  Combina el esquema de mantenimiento mensual con la provisión e
+                  instalación de equipos por parte de equipo Icterus para mayor
+                  respaldo operativo.
+                </p>
+                <ul class="text-secondary small ps-3 mb-4">
+                  <li class="mb-1">
+                    Provisión e instalación de equipos gestionada por Icterus.
+                  </li>
+                  <li class="mb-1">
+                    Mantenimiento preventivo y correctivo dos veces al mes en
+                    sitio.
+                  </li>
+                  <li>
+                    Gestión, provisión e instalación de consumibles, mantenimiento y piezas de
+                    reparación.
+                  </li>
+                </ul>
+              </div>
+              <a href="/contacto/" class="btn btn-outline-primary btn-sm w-100">
+                <span>Solicitar Evaluación Plan Empresa</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRITERIO PRÁCTICO Y REGLAS DE COBERTURA -->
+  <section class="py-5 bg-white">
+    <div class="container-xl">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card h-100 border shadow-sm rounded-4">
+            <div class="card-body p-4">
+              <span class="badge bg-primary bg-opacity-10 text-primary font-code fw-bold px-3 py-1 rounded-pill mb-2">
+                Cómo Elegir
+              </span>
+              <h2 class="h4 fw-bold text-dark mb-3">
+                ¿Cuál Modalidad Encaja Mejor con Tu Negocio?
+              </h2>
+              <p class="text-secondary small mb-3">
+                La <strong>Atención Inmediata</strong> resulta ideal cuando se
+                presenta un incidente puntual y buscas una solución directa en
+                sitio sin comprometerte a un esquema mensual.
+              </p>
+              <p class="text-secondary small mb-3">
+                El <strong>Plan de Mantenimiento</strong> conviene cuando tus
+                computadoras, laptops o impresoras trabajan a diario y necesitas
+                dos intervenciones mensuales preventivas y correctivas con
+                gestión de piezas y consumibles.
+              </p>
+              <p class="text-secondary small mb-0">
+                El <strong>Plan Empresa</strong> es la alternativa integral
+                cuando, además de las dos visitas mensuales y la gestión de
+                piezas y consumibles, requieres que Icterus provea e instale la
+                impresora.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card h-100 border shadow-sm rounded-4">
+            <div class="card-body p-4">
+              <span class="badge bg-warning bg-opacity-10 text-warning-emphasis font-code fw-bold px-3 py-1 rounded-pill mb-2">
+                Cobertura y Alcance
+              </span>
+              <h2 class="h4 fw-bold text-dark mb-3">
+                Zona, Horario y Alcance de Esta Etapa
+              </h2>
+              <ul class="text-secondary small ps-3 mb-3">
+                <li class="mb-2">
+                  <strong>Cobertura presencial:</strong> toda La Guaira (desde
+                  Carayaca hasta Caribe/Naiguatá) y zona central de Caracas.
+                </li>
+                <li class="mb-2">
+                  <strong>Horario y respuesta:</strong> lunes a viernes de 8:00
+                  a. m. a 5:00 p. m., con respuesta en máximo 24 horas en
+                  horario laboral.
+                </li>
+                <li>
+                  <strong>Alcance vigente:</strong> consultoría IT, reparación,
+                  mantenimiento e instalación de hardware (PCs de escritorio,
+                  laptops e impresoras láser), drivers y software. En esta etapa
+                  no cubrimos desarrollo web, software a medida, hosting ni
+                  dominios.
+                </li>
+              </ul>
+              <p class="text-muted small mb-0">
+                * Los valores y condiciones finales de cada modalidad se definen
+                según el diagnóstico y alcance de tus equipos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="py-5 bg-dark text-white text-center">
+    <div class="container-xl" style="max-width: 720px">
+      <span class="badge bg-warning text-dark font-code fw-bold px-3 py-2 rounded-pill mb-3">
+        SOLICITUD POR CORREO
+      </span>
+      <h2 class="display-6 font-headline fw-bold mb-3">
+        Coordina tu plan o diagnóstico con Icterus
+      </h2>
+      <p class="text-white-50 mb-4">
+        Escríbenos desde la página de contacto enviando tu nombre, correo,
+        teléfono, ubicación exacta del local y una foto del equipo. Si tienes
+        una emergencia real con un equipo inoperativo en nuestra zona, utiliza
+        el canal de WhatsApp habilitado para urgencias.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="/contacto/" class="btn btn-primary btn-lg px-4 py-3">
+          <i class="bi bi-envelope-fill me-1"></i>
+          <span>Ir al Formulario de Contacto</span>
+        </a>
+        <a
+          href="https://wa.me/584241790942?text=Hola%20Icterus,%20tenemos%20una%20emergencia%20operativa%20en%20La%20Guaira%20o%20Caracas%20con%20un%20equipo%20inoperativo."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-success btn-lg px-4 py-3"
+        >
+          <i class="bi bi-whatsapp me-1"></i>
+          <span>WhatsApp de Emergencia</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

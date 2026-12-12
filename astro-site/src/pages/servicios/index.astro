@@ -1,0 +1,397 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import BarraCapacidadesTecnicas from "../../components/index/barraCapacidadesTecnicas.astro";
+import SectoresAtendidos from "../../components/index/sectoresAtendidos.astro";
+import Planes from "../../components/index/planes.astro";
+// import Layout from "../../layouts/Layout.astro";
+// import Layout from "../../layouts/Layout.astro";
+
+const headerCta = {
+  href: "https://wa.me/584241790942?text=Hola%20Jos%C3%A9%20(Icterus),%20necesito%20soporte%20t%C3%A9cnico%20presencial%20urgente.",
+  label: "Urgencia Presencial",
+  variant: "emergency" as const,
+  showDot: true,
+};
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": ["ProfessionalService", "LocalBusiness"],
+    name: "Icterus - Soporte Técnico Presencial",
+    url: "https://icterus.com.ve/soporte-tecnico/",
+    telephone: "+584241790942",
+    email: "contacto@icterus.com.ve",
+    priceRange: "$$",
+    areaServed: [
+      { "@type": "City", name: "Catia La Mar" },
+      { "@type": "City", name: "Maiquetía" },
+      { "@type": "City", name: "Urimare" },
+      { "@type": "City", name: "La Guaira" },
+      { "@type": "City", name: "Caraballeda" },
+      { "@type": "City", name: "Caracas" },
+    ],
+    founder: {
+      "@type": "Person",
+      name: "José Rodríguez",
+      jobTitle: "TSU en Informática & Especialista de Campo",
+    },
+  },
+];
+---
+
+<Layout
+  title="Soporte Técnico IT e Impresoras Láser en La Guaira y Caracas | Icterus"
+  description="Reparación en sitio de impresoras láser, PCs de cobro, redes LAN y mantenimiento preventivo contra salitre en La Guaira y Caracas. Atención de José Rodríguez."
+  keywords="reparacion impresoras laser la guaira, soporte computadoras catia la mar, servicio tecnico maiquetia, reparacion pc caracas, mantenimiento computadoras aduanas la guaira, soporte tecnico pymes caracas, icterus"
+  canonical="https://icterus.com.ve/soporte-tecnico/"
+  ogTitle="Soporte Técnico en Sitio: Impresoras Láser y PCs en La Guaira y Caracas"
+  ogDescription="Servicio técnico presencial urgente para bodegones, agencias aduaneras y comercios. Respuesta ágil en La Guaira y Caracas."
+  twitterTitle="Soporte Técnico en La Guaira y Caracas | Icterus"
+  twitterDescription="Reparación de impresoras láser, PCs de cobro y redes LAN en sitio. Contacto directo con el especialista José Rodríguez."
+  headerCta={headerCta}
+  schemas={schemas}
+>
+  <!-- HERO DE LA PÁGINA -->
+  <section class="hero-section py-5">
+    <div class="container-xl">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-8">
+          <div class="badge-orange mb-3 mt-5">
+            <span class="active-dot"></span>
+            <span>Icterus Soluciones Tecnológicas • Técnico Presencials</span>
+          </div>
+
+          <h1 class="hero-h1 mb-3">
+            <span class="highlight-orange">Soporte Técnico en Sitio</span>{" "}
+            Mantenimiento de Impresoras Láser y Redes para Comercios.
+          </h1>
+
+          <p class="hero-subtitle mb-4">
+            <strong>Diagnosticamos, Reparamos, Optimizamos</strong> la
+            infraestructura informática de pequeñas empresas, comercios y
+            oficinas, agencias aduaneras, restaurantes, bodegones y oficinas.
+            Protegiendo la operatividad diaria con
+            <strong> Atención presencial</strong>
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a
+              href="https://wa.me/584241790942?text=Hola%20Jos%C3%A9,%20necesito%20atenci%C3%B3n%20t%C3%A9cnica%20en%20mi%20local."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg px-4 py-3"
+            >
+              <i class="bi bi-whatsapp"></i>
+              <span>Solicitar Visita en Sitio</span>
+            </a>
+            <a
+              href="#servicios-detalle"
+              class="btn btn-outline-primary btn-lg px-4 py-3"
+            >
+              <i class="bi bi-gear-wide-connected"></i>
+              <span>Ver síntomas y fallas comunes</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-4 text-center">
+          <div class="p-4 bg-white rounded-4 border shadow-sm text-start">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img
+                src="/img/yo.jpg"
+                alt="José Rodríguez - Técnico de Campo"
+                class="rounded-circle"
+                width="60"
+                height="60"
+                style="object-fit: cover;"
+              />
+              <div>
+                <h2 class="h5 fw-bold text-dark mb-0">José Rodríguez</h2>
+                <div class="small text-muted font-code">
+                  Especialista en el Campo
+                </div>
+              </div>
+            </div>
+            <hr />
+            <ul class="list-unstyled small d-flex flex-column gap-2 mb-3 text-secondary">
+              <li>
+                <i class="bi bi-check2-circle text-success me-2"></i>
+                <strong>Respuesta rápida:</strong> 20 a 45 min en La Guaira.
+              </li>
+              <li>
+                <i class="bi bi-check2-circle text-success me-2"></i>
+                <strong>Atención Caracas:</strong> Agendamiento coordinado en el
+                día.
+              </li>
+              <li>
+                <i class="bi bi-check2-circle text-success me-2"></i>
+                <strong>Repuestos & Garantía:</strong> Calibración probada en
+                sitio.
+              </li>
+              <li>
+                <i class="bi bi-check2-circle text-success me-2"></i>
+                <strong>Seguridad de Datos:</strong> Cero riesgo en sistemas
+                contables.
+              </li>
+            </ul>
+            <a
+              href="tel:+584241790942"
+              class="btn btn-outline-dark btn-sm w-100 py-2"
+            >
+              <i class="bi bi-telephone-fill me-1"></i> Llamar al 0424-1790942
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <BarraCapacidadesTecnicas />
+
+  <!-- ESPECIALIDADES TÉCNICAS EN SITIO -->
+  <section id="servicios-detalle" class="py-5 bg-light">
+    <div class="container-xl">
+      <div class="text-center mb-5" style="max-width: 760px; margin: 0 auto">
+        <span class="section-tag">Servicios técnicos especializados</span>
+        <h2 class="section-title">
+          Qué resolvemos en tus equipos y sistemas de trabajo
+        </h2>
+        <p class="text-secondary">
+          Conocemos a fondo las fallas mecánicas, térmicas y de red que detienen
+          la impresión en oficina o punto de facturación, y las atacamos en
+          sitio para recuperar la operatividad del equipo:
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1. Impresoras Láser -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 shadow-sm p-4 rounded-4">
+            <div class="service-icon-wrapper mb-3 text-primary fs-2">
+              <i class="bi bi-printer-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold text-dark">
+              Impresoras Láser de Alto Tráfico
+            </h3>
+            <p class="text-secondary small">
+              Mantenimiento preventivo y reactivo de impresoras monocromáticas y
+              multifuncionales en agencias de carga y oficinas contables.
+            </p>
+            <ul class="service-features-list small text-secondary">
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Atascos y problemas de
+                arrastre.
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Calidad de impresión y
+                unidad fusora
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Conectividad, drivers
+                y escaneo en red.
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Marcas: HP LaserJet,
+                Canon, Xerox, Brother, Samsung.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. PCs y Laptos-->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 shadow-sm p-4 rounded-4">
+            <div class="service-icon-wrapper mb-3 text-primary fs-2">
+              <i class="bi bi-pc-display"></i>
+            </div>
+            <h3 class="h5 fw-bold text-dark">
+              computadoras de escritorio y laptops
+            </h3>
+            <p class="text-secondary small">
+              Intervenimos estaciones de trabajo administrativas y de atención
+              al público para corregir fallas de hardware o sistema y extender
+              su vida útil:
+            </p>
+            <ul class="service-features-list small text-secondary">
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Mantenimiento
+                preventivo y correctivo.
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Diagnóstico de
+                encendido y reemplazo de piezas.
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Optimización de
+                rendimiento y sistemas operativos.
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Respaldo de sistemas
+                A2, Saint, Profit Plus y Valery.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. Redes LAN & Puntos POS -->
+        <div class="col-lg-4 col-md-12">
+          <div class="card h-100 border-0 shadow-sm p-4 rounded-4">
+            <div class="service-icon-wrapper mb-3 text-primary fs-2">
+              <i class="bi bi-clipboard-check-fill"></i>
+            </div>
+            <h3 class="h5 fw-bold text-dark">Consultoría IT</h3>
+            <p class="text-secondary small">
+              Acompañamos a pymes sin departamento interno de sistemas para que
+              inviertan bien y trabajen sobre estaciones ordenadas y estables:
+            </p>
+            <ul class="service-features-list small text-secondary">
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Asesoría de compras y
+                actualización tecnológica.
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Instalación y puesta a
+                punto de puestos de trabajo.
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Integración en red
+                local/].
+              </li>
+              <li>
+                <i class="bi bi-check2 text-primary"></i> Prevención de
+                desconexiones en pasarelas de pago.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <SectoresAtendidos />
+
+  <!-- COBERTURA DETALLADA LA GUAIRA & CARACAS -->
+  <section class="py-5">
+    <div class="container-xl">
+      <div class="text-center mb-5" style="max-width: 720px; margin: 0 auto">
+        <span class="section-tag">ZONAS DE ATENCIÓN DIRECTA</span>
+        <h2 class="section-title">¿Dónde Prestamos Soporte Presencial?</h2>
+        <p class="text-secondary">
+          Desplazamiento ágil con instrumental técnico a tu local comercial u
+          oficina.
+        </p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 border rounded-3 bg-white h-100">
+            <h3 class="h5 fw-bold text-dark">
+              <i class="bi bi-geo-alt-fill text-warning me-2"></i>Catia La Mar &
+              Urimare
+            </h3>
+            <p class="small text-muted mb-2">
+              <strong>Tiempo estimado:</strong> 20 a 35 min
+            </p>
+            <p class="small text-secondary mb-0">
+              Playa Grande, Las Tunitas, La Atlántida, La Soublette y zonas
+              comerciales.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 border rounded-3 bg-white h-100">
+            <h3 class="h5 fw-bold text-dark">
+              <i class="bi bi-geo-alt-fill text-warning me-2"></i>Maiquetía &
+              Aeropuerto
+            </h3>
+            <p class="small text-muted mb-2">
+              <strong>Tiempo estimado:</strong> 25 a 40 min
+            </p>
+            <p class="small text-secondary mb-0">
+              Calle Los Baños, El Rincón, empresas aduaneras y almacenes
+              aeroportuarios.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 border rounded-3 bg-white h-100">
+            <h3 class="h5 fw-bold text-dark">
+              <i class="bi bi-geo-alt-fill text-warning me-2"></i>La Guaira &
+              Puerto
+            </h3>
+            <p class="small text-muted mb-2">
+              <strong>Tiempo estimado:</strong> 30 a 45 min
+            </p>
+            <p class="small text-secondary mb-0">
+              Zona Portuaria, Casco Colonial, Punta de Mulatos y oficinas de
+              logística.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-6">
+          <div class="p-4 border rounded-3 bg-white h-100">
+            <h3 class="h5 fw-bold text-dark">
+              <i class="bi bi-geo-alt-fill text-warning me-2"></i>Caraballeda &
+              Macuto
+            </h3>
+            <p class="small text-muted mb-2">
+              <strong>Tiempo estimado:</strong> 35 a 50 min
+            </p>
+            <p class="small text-secondary mb-0">
+              Tanaguarena, Los Corales, El Palmar Este, restaurantes y hoteles
+              de la costa.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-12 col-lg-6">
+          <div class="p-4 border border-warning rounded-3 bg-white h-100">
+            <h3 class="h5 fw-bold text-dark">
+              <i class="bi bi-building text-warning me-2"></i>Caracas (Distrito
+              Capital)
+            </h3>
+            <p class="small text-muted mb-2">
+              <strong>Modalidad:</strong> Visitas coordinadas
+            </p>
+            <p class="small text-secondary mb-0">
+              Chacao, Las Mercedes, Centro, La Candelaria, La California, San
+              Bernardino y firmas PyME.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="py-5 bg-dark text-white text-center">
+    <div class="container-xl" style="max-width: 720px">
+      <span class="badge bg-warning text-dark font-code fw-bold px-3 py-2 rounded-pill mb-3">
+        ATENCIÓN SIN INTERMEDIARIOS
+      </span>
+      <h2 class="display-6 font-headline fw-bold mb-3">
+        Cuéntanos qué equipo o sistema necesitas atende?
+      </h2>
+      <p class="text-white-50 mb-4">
+        Para agendar un diagnóstico, una actualización o un plan de
+        mantenimiento, escríbenos por correo indicando tu nombre, teléfono,
+        ubicación exacta del local y una foto del equipo. Si tienes un equipo
+        crítico detenido hoy mismo dentro de La Guaira o la zona central de
+        Caracas, utiliza nuestro canal de WhatsApp para emergencias operativas.
+      </p>
+      <div>
+        <a
+          href="../contacto/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-lg px-4 py-3"
+        >
+          <i class="bi bi-envelope"></i>
+          <span>Ir al formulario de contacto</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -2,28 +2,48 @@
 // SPECIALIZED SERVICES SECTION
 // ==========================================
 
+.section-tag {
+  font-family: $font-family-code;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: $brand-orange;
+  letter-spacing: 0.1em;
+}
+
+.section-title {
+  font-family: $font-family-headline;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  color: $brand-charcoal;
+  margin-top: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.service-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+
+  li {
+    font-size: 0.875rem;
+    color: #334155;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    i, .bullet-check {
+      color: $brand-orange;
+      font-weight: bold;
+    }
+  }
+}
+
 .services-section {
   padding: 5rem 0;
   background-color: $brand-gray-light;
   position: relative;
-
-  .section-tag {
-    font-family: $font-family-code;
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    color: $brand-orange;
-    letter-spacing: 0.1em;
-  }
-
-  .section-title {
-    font-family: $font-family-headline;
-    font-weight: 800;
-    font-size: clamp(1.8rem, 3vw, 2.6rem);
-    color: $brand-charcoal;
-    margin-top: 0.35rem;
-    margin-bottom: 1rem;
-  }
 
   .service-card {
     background: #ffffff;
@@ -70,26 +90,6 @@
       font-size: 0.95rem;
       line-height: 1.6;
       margin-bottom: 1.25rem;
-    }
-
-    .service-features-list {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 1.5rem 0;
-
-      li {
-        font-size: 0.875rem;
-        color: #334155;
-        margin-bottom: 0.5rem;
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-
-        i, .bullet-check {
-          color: $brand-orange;
-          font-weight: bold;
-        }
-      }
     }
 
     .service-tags {

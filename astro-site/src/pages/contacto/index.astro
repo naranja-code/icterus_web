@@ -1,0 +1,168 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import DiagnosticForm from "../../components/DiagnosticForm.astro";
+
+const headerCta = {
+  href: "https://wa.me/584241790942?text=Hola%20Jos%C3%A9%20(Icterus),%20deseo%20comunicarme%20contigo.",
+  label: "Escribir al WhatsApp",
+  variant: "primary" as const,
+  showDot: false,
+};
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    name: "Página de Contacto de Icterus",
+    url: "https://icterus.com.ve/contacto/",
+    mainEntity: {
+      "@type": "ProfessionalService",
+      name: "Icterus Soluciones Tecnológicas",
+      telephone: "+584241790942",
+      email: "contacto@icterus.com.ve",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Catia La Mar",
+        addressRegion: "La Guaira",
+        addressCountry: "VE",
+      },
+    },
+  },
+];
+---
+
+<Layout
+  title="Contacto y Cotización Directa | Icterus - José Rodríguez"
+  description="Comunícate directamente con José Rodríguez (Icterus). Soporte técnico en La Guaira y Caracas, o desarrollo web y hosting remoto en Venezuela. WhatsApp: 0424-1790942."
+  keywords="contacto icterus, telefono soporte tecnico la guaira, whatsapp jose rodriguez tecnico, cotizar pagina web venezuela, correo contacto icterus"
+  canonical="https://icterus.com.ve/contacto/"
+  ogTitle="Contacto Directo | Icterus - Soluciones Tecnológicas"
+  ogDescription="Solicita asistencia técnica en sitio para tu comercio o cotiza tu próximo desarrollo web."
+  twitterTitle="Contacto Directo con José Rodríguez | Icterus"
+  twitterDescription="Línea telefónica, WhatsApp y correo corporativo de Icterus."
+  headerCta={headerCta}
+  schemas={schemas}
+>
+  <!-- SECCIÓN DE CONTACTO -->
+  <section class="form-section py-5">
+    <div class="container-xl">
+      <div class="row align-items-center gy-5 mt-2">
+        <!-- Columna Izquierda: Información Directa -->
+        <div class="col-lg-5">
+          <div class="badge-orange mb-3">
+            <i class="bi bi-clock-history"></i>
+            <span>ATENCIÓN DIRECTA Y PERSONALIZADA</span>
+          </div>
+
+          <h1 class="display-6 font-headline fw-bold text-dark mb-3">
+            Conversemos sobre tu requerimiento tecnológico.
+          </h1>
+
+          <p class="text-secondary fs-6 mb-4">
+            Ya sea una emergencia técnica en tu local de
+            <strong>La Guaira o Caracas</strong>, o la cotización de tu nuevo
+            sitio web en <strong>cualquier parte de Venezuela</strong>, te
+            atiendo de forma transparente y sin intermediarios.
+          </p>
+
+          <div class="d-flex flex-column gap-3 mb-4">
+            <!-- Teléfono / WhatsApp -->
+            <div class="d-flex align-items-center gap-3">
+              <div
+                class="rounded-circle bg-warning bg-opacity-10 text-warning p-2 d-flex align-items-center justify-content-center"
+                style="width: 48px; height: 48px"
+              >
+                <i class="bi bi-whatsapp fs-5"></i>
+              </div>
+              <div>
+                <div class="small text-secondary font-code">
+                  WhatsApp / Llamadas Directas
+                </div>
+                <div>
+                  <a
+                    href="https://wa.me/584241790942"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="fw-bold text-dark fs-6 text-decoration-none"
+                    >+58 (424) 179-0942</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Correo Electrónico -->
+            <div class="d-flex align-items-center gap-3">
+              <div
+                class="rounded-circle bg-warning bg-opacity-10 text-warning p-2 d-flex align-items-center justify-content-center"
+                style="width: 48px; height: 48px"
+              >
+                <i class="bi bi-envelope-at-fill fs-5"></i>
+              </div>
+              <div>
+                <div class="small text-secondary font-code">
+                  Correo Corporativo
+                </div>
+                <div>
+                  <a
+                    href="mailto:contacto@icterus.com.ve?subject=Consulta%20desde%20la%20web"
+                    class="fw-bold text-dark fs-6 text-decoration-none"
+                    >contacto@icterus.com.ve</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Ubicación y Cobertura -->
+            <div class="d-flex align-items-center gap-3">
+              <div
+                class="rounded-circle bg-warning bg-opacity-10 text-warning p-2 d-flex align-items-center justify-content-center"
+                style="width: 48px; height: 48px"
+              >
+                <i class="bi bi-geo-alt-fill fs-5"></i>
+              </div>
+              <div>
+                <div class="small text-secondary font-code">
+                  Cobertura Operativa
+                </div>
+                <div class="fw-bold text-dark fs-6">
+                  La Guaira & Caracas (Presencial) • Venezuela (Remoto)
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-3 bg-white border shadow-sm">
+            <div class="d-flex align-items-center gap-2 text-warning mb-1">
+              <i class="bi bi-shield-shaded"></i>
+              <span class="fw-bold small font-code text-dark"
+                >Garantía Operativa Icterus</span
+              >
+            </div>
+            <p class="small text-secondary mb-0">
+              Presupuestos claros y tiempos de entrega garantizados. En
+              reparaciones físicas, solo pagas cuando el equipo esté 100%
+              probado en tu presencia.
+            </p>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Formulario Interactivo -->
+        <div class="col-lg-7">
+          <DiagnosticForm
+            formTitle="Envía tu Consulta o Solicitud"
+            formHeadingTag="h2"
+            formSubtitle="Completa los datos y se abrirá tu conversación de WhatsApp con el mensaje estructurado para responderte de inmediato."
+            negocioLabel="Comercio o Empresa *"
+            detalleLabel="Detalles del requerimiento o falla"
+            detallePlaceholder="Describe brevemente la falla de tu equipo o los objetivos de tu sitio web..."
+            submitLabel="Enviar Solicitud a WhatsApp"
+            showSecurityNote={false}
+            successTitle="¡Solicitud Generada!"
+            successDescription="Se ha preparado tu mensaje para iniciar la conversación directa de WhatsApp con José Rodríguez."
+            waButtonLabel="Abrir WhatsApp"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

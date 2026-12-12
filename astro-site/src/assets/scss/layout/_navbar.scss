@@ -30,7 +30,7 @@
     text-decoration: none;
 
     .brand-logo-img {
-      content: url("../../img/logo_imagen_original2-Photoroom.png");
+      content: url("/img/logo_imagen_original2-Photoroom.png");
       height: 46px;
       width: auto;
       object-fit: contain;
@@ -39,7 +39,7 @@
     }
 
     &:hover .brand-logo-img {
-      content: url("../../img/imagen_hover2-Photoroom.png");
+      content: url("/img/imagen_hover2-Photoroom.png");
       // transform: translateX(10px) rotate(10deg) translateY(5px) // otra idea animacion
     }
 
